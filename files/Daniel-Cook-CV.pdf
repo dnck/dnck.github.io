@@ -1,0 +1,131 @@
+%PDF-1.4
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [5 0 R 7 0 R] /Count 2 >>
+endobj
+3 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica >>
+endobj
+4 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica-Bold >>
+endobj
+5 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents 6 0 R >>
+endobj
+6 0 obj
+<< /Length 4150 >>
+stream
+BT /F2 26 Tf 0.12 0.23 0.29 rg 1 0 0 1 48 742 Tm (Daniel J. Cook) Tj ET
+BT /F2 13 Tf 0.12 0.14 0.14 rg 1 0 0 1 48 707.5 Tm (Principal Engineer | AI Platforms & Distributed Systems) Tj ET
+BT /F1 9 Tf 0.12 0.14 0.14 rg 1 0 0 1 48 688 Tm (New York, NY | cookdj0128@gmail.com | linkedin.com/in/danjohncook) Tj ET
+BT /F2 10 Tf 0.12 0.23 0.29 rg 1 0 0 1 48 668.5 Tm (PROFESSIONAL SUMMARY) Tj ET
+0.65 0.72 0.72 RG 0.5 w 48 664 m 564 664 l S
+BT /F1 10 Tf 0.12 0.14 0.14 rg 1 0 0 1 48 648 Tm (Principal engineer and technical leader specializing in enterprise AI platforms, distributed systems and) Tj ET
+BT /F1 10 Tf 0.12 0.14 0.14 rg 1 0 0 1 48 635.5 Tm (infrastructure. Experienced in defining technical strategy, leading engineering contributors and) Tj ET
+BT /F1 10 Tf 0.12 0.14 0.14 rg 1 0 0 1 48 623 Tm (delivering complex systems into production. Published research background in cognitive neuroscience and) Tj ET
+BT /F1 10 Tf 0.12 0.14 0.14 rg 1 0 0 1 48 610.5 Tm (computational models of human cognition.) Tj ET
+BT /F2 10 Tf 0.12 0.23 0.29 rg 1 0 0 1 48 588 Tm (PROFESSIONAL EXPERIENCE) Tj ET
+0.65 0.72 0.72 RG 0.5 w 48 583.5 m 564 583.5 l S
+BT /F2 11 Tf 0.12 0.14 0.14 rg 1 0 0 1 48 563.5 Tm (Major League Baseball | New York, NY) Tj ET
+BT /F2 10 Tf 0.12 0.14 0.14 rg 1 0 0 1 48 547 Tm (Principal Site Reliability Engineer | Mar 2026 - Present) Tj ET
+BT /F1 9 Tf 0.12 0.14 0.14 rg 1 0 0 1 48 532.5 Tm (Senior Site Reliability Engineer | Jan 2022 - Mar 2026) Tj ET
+BT /F2 10 Tf 0.12 0.23 0.29 rg 1 0 0 1 48 514 Tm (AI platforms & engineering leadership) Tj ET
+BT /F1 10 Tf 0.12 0.14 0.14 rg 1 0 0 1 48 497.5 Tm (-) Tj ET
+BT /F1 10 Tf 0.12 0.14 0.14 rg 1 0 0 1 62 497.5 Tm (Architected and led development of enterprise AI capabilities for engineering and operational) Tj ET
+BT /F1 10 Tf 0.12 0.14 0.14 rg 1 0 0 1 62 485 Tm (workflows.) Tj ET
+BT /F1 10 Tf 0.12 0.14 0.14 rg 1 0 0 1 48 469.5 Tm (-) Tj ET
+BT /F1 10 Tf 0.12 0.14 0.14 rg 1 0 0 1 62 469.5 Tm (Established technical vision, architecture and priorities; coordinated contributors, mentored) Tj ET
+BT /F1 10 Tf 0.12 0.14 0.14 rg 1 0 0 1 62 457 Tm (engineers and managed independent contractors.) Tj ET
+BT /F1 10 Tf 0.12 0.14 0.14 rg 1 0 0 1 48 441.5 Tm (-) Tj ET
+BT /F1 10 Tf 0.12 0.14 0.14 rg 1 0 0 1 62 441.5 Tm (Designed reliable distributed systems for durable execution, recovery and persistent records.) Tj ET
+BT /F1 10 Tf 0.12 0.14 0.14 rg 1 0 0 1 48 426 Tm (-) Tj ET
+BT /F1 10 Tf 0.12 0.14 0.14 rg 1 0 0 1 62 426 Tm (Developed authorization-aware agent systems and secure enterprise integrations.) Tj ET
+BT /F1 10 Tf 0.12 0.14 0.14 rg 1 0 0 1 48 410.5 Tm (-) Tj ET
+BT /F1 10 Tf 0.12 0.14 0.14 rg 1 0 0 1 62 410.5 Tm (Built evaluation and expert feedback workflows for AI system quality and reliability.) Tj ET
+BT /F1 10 Tf 0.12 0.14 0.14 rg 1 0 0 1 48 395 Tm (-) Tj ET
+BT /F1 10 Tf 0.12 0.14 0.14 rg 1 0 0 1 62 395 Tm (Developed retrieval-augmented generation and self-hosted model inference capabilities.) Tj ET
+BT /F1 10 Tf 0.12 0.14 0.14 rg 1 0 0 1 48 379.5 Tm (-) Tj ET
+BT /F1 10 Tf 0.12 0.14 0.14 rg 1 0 0 1 62 379.5 Tm (Co-founded and chaired an internal generative AI engineering community, facilitating knowledge) Tj ET
+BT /F1 10 Tf 0.12 0.14 0.14 rg 1 0 0 1 62 367 Tm (sharing and cross-team collaboration.) Tj ET
+BT /F2 10 Tf 0.12 0.23 0.29 rg 1 0 0 1 48 347.5 Tm (Infrastructure & reliability) Tj ET
+BT /F1 10 Tf 0.12 0.14 0.14 rg 1 0 0 1 48 331 Tm (-) Tj ET
+BT /F1 10 Tf 0.12 0.14 0.14 rg 1 0 0 1 62 331 Tm (Co-led modernization of observability infrastructure, reducing operational costs.) Tj ET
+BT /F1 10 Tf 0.12 0.14 0.14 rg 1 0 0 1 48 315.5 Tm (-) Tj ET
+BT /F1 10 Tf 0.12 0.14 0.14 rg 1 0 0 1 62 315.5 Tm (Designed and operated observability systems across distributed facilities and cloud environments.) Tj ET
+BT /F1 10 Tf 0.12 0.14 0.14 rg 1 0 0 1 48 300 Tm (-) Tj ET
+BT /F1 10 Tf 0.12 0.14 0.14 rg 1 0 0 1 62 300 Tm (Modernized alerting and application performance monitoring, advancing Kubernetes, GitOps, CI/CD and) Tj ET
+BT /F1 10 Tf 0.12 0.14 0.14 rg 1 0 0 1 62 287.5 Tm (infrastructure as code.) Tj ET
+BT /F1 9 Tf 0.4 0.44 0.43 rg 1 0 0 1 550 30 Tm (1) Tj ET
+endstream
+endobj
+7 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents 8 0 R >>
+endobj
+8 0 obj
+<< /Length 4460 >>
+stream
+BT /F2 17 Tf 0.12 0.23 0.29 rg 1 0 0 1 48 742 Tm (Daniel J. Cook) Tj ET
+BT /F2 10 Tf 0.12 0.23 0.29 rg 1 0 0 1 48 711.5 Tm (EARLIER EXPERIENCE) Tj ET
+0.65 0.72 0.72 RG 0.5 w 48 707 m 564 707 l S
+BT /F2 11 Tf 0.12 0.14 0.14 rg 1 0 0 1 48 687 Tm (DevOps Engineer | Innovation Rocks GmbH) Tj ET
+BT /F1 9 Tf 0.12 0.14 0.14 rg 1 0 0 1 48 670.5 Tm (Nov 2020 - Dec 2021) Tj ET
+BT /F1 10 Tf 0.12 0.14 0.14 rg 1 0 0 1 48 656 Tm (-) Tj ET
+BT /F1 10 Tf 0.12 0.14 0.14 rg 1 0 0 1 62 656 Tm (Designed streaming data pipelines on Kubernetes and built HTTP API gateways in Go and Python;) Tj ET
+BT /F1 10 Tf 0.12 0.14 0.14 rg 1 0 0 1 62 643.5 Tm (implemented observability and automated provisioning.) Tj ET
+BT /F2 11 Tf 0.12 0.14 0.14 rg 1 0 0 1 48 624 Tm (DevOps Engineer | Visualix GmbH) Tj ET
+BT /F1 9 Tf 0.12 0.14 0.14 rg 1 0 0 1 48 607.5 Tm (Jan 2020 - Nov 2020) Tj ET
+BT /F1 10 Tf 0.12 0.14 0.14 rg 1 0 0 1 48 593 Tm (-) Tj ET
+BT /F1 10 Tf 0.12 0.14 0.14 rg 1 0 0 1 62 593 Tm (Built cloud migration and provisioning software; developed automated failure detection and) Tj ET
+BT /F1 10 Tf 0.12 0.14 0.14 rg 1 0 0 1 62 580.5 Tm (remediation and led communications encryption.) Tj ET
+BT /F2 11 Tf 0.12 0.14 0.14 rg 1 0 0 1 48 561 Tm (Cognitive Scientist | Helix Cognitive Computing GmbH) Tj ET
+BT /F1 9 Tf 0.12 0.14 0.14 rg 1 0 0 1 48 544.5 Tm (Feb 2018 - Dec 2019) Tj ET
+BT /F1 10 Tf 0.12 0.14 0.14 rg 1 0 0 1 48 530 Tm (-) Tj ET
+BT /F1 10 Tf 0.12 0.14 0.14 rg 1 0 0 1 62 530 Tm (Modeled peer-to-peer consensus protocols, built log analysis tooling and automated cloud) Tj ET
+BT /F1 10 Tf 0.12 0.14 0.14 rg 1 0 0 1 62 517.5 Tm (deployments.) Tj ET
+BT /F2 11 Tf 0.12 0.14 0.14 rg 1 0 0 1 48 498 Tm (Scientific Editor | ScienceOpen GmbH) Tj ET
+BT /F1 9 Tf 0.12 0.14 0.14 rg 1 0 0 1 48 481.5 Tm (Oct 2014 - Dec 2017) Tj ET
+BT /F1 10 Tf 0.12 0.14 0.14 rg 1 0 0 1 48 467 Tm (-) Tj ET
+BT /F1 10 Tf 0.12 0.14 0.14 rg 1 0 0 1 62 467 Tm (Managed scientific peer review, produced traffic analytics and developed academic search indexing) Tj ET
+BT /F1 10 Tf 0.12 0.14 0.14 rg 1 0 0 1 62 454.5 Tm (tools.) Tj ET
+BT /F2 11 Tf 0.12 0.14 0.14 rg 1 0 0 1 48 435 Tm (Graduate Researcher | Fraunhofer Institute for Telecommunications) Tj ET
+BT /F1 9 Tf 0.12 0.14 0.14 rg 1 0 0 1 48 418.5 Tm (Feb 2016 - Nov 2016) Tj ET
+BT /F1 10 Tf 0.12 0.14 0.14 rg 1 0 0 1 48 404 Tm (-) Tj ET
+BT /F1 10 Tf 0.12 0.14 0.14 rg 1 0 0 1 62 404 Tm (Conducted visual perception experiments and applied machine learning and regression to image and) Tj ET
+BT /F1 10 Tf 0.12 0.14 0.14 rg 1 0 0 1 62 391.5 Tm (EEG data.) Tj ET
+BT /F2 10 Tf 0.12 0.23 0.29 rg 1 0 0 1 48 371 Tm (TECHNICAL COMPETENCIES) Tj ET
+0.65 0.72 0.72 RG 0.5 w 48 366.5 m 564 366.5 l S
+BT /F1 10 Tf 0.12 0.14 0.14 rg 1 0 0 1 48 350.5 Tm (Go, Python, C, C++, Bash, SQL; LLMs, MCP, RAG, agent orchestration, evaluation, vLLM; PostgreSQL,) Tj ET
+BT /F1 10 Tf 0.12 0.14 0.14 rg 1 0 0 1 48 338 Tm (Redis, REST, microservices; OIDC, Kubernetes, GCP, AWS, Terraform, GitOps, Prometheus and Grafana.) Tj ET
+BT /F2 10 Tf 0.12 0.23 0.29 rg 1 0 0 1 48 315.5 Tm (EDUCATION & RESEARCH) Tj ET
+0.65 0.72 0.72 RG 0.5 w 48 311 m 564 311 l S
+BT /F2 10 Tf 0.12 0.14 0.14 rg 1 0 0 1 48 295 Tm (M.Sc. Cognitive Neuroscience | Humboldt University of Berlin, 2017) Tj ET
+BT /F1 9 Tf 0.12 0.14 0.14 rg 1 0 0 1 48 280.5 Tm (Einstein Master's Award, 2017. Thesis: The Discrimination of Fractal Patterns in Human Vision.) Tj ET
+BT /F1 10 Tf 0.12 0.14 0.14 rg 1 0 0 1 48 266 Tm (Postgraduate Certificate, Cognitive Science | University of Central Florida, 2013) Tj ET
+BT /F1 10 Tf 0.12 0.14 0.14 rg 1 0 0 1 48 248.5 Tm (B.A. Philosophy, minor in Psychology | Eckerd College, 2007) Tj ET
+BT /F2 10 Tf 0.12 0.23 0.29 rg 1 0 0 1 48 226 Tm (SCIENTIFIC PUBLICATIONS) Tj ET
+0.65 0.72 0.72 RG 0.5 w 48 221.5 m 564 221.5 l S
+BT /F1 9 Tf 0.12 0.14 0.14 rg 1 0 0 1 48 205.5 Tm (Martins, M. J. D.*, Cook, D. J.*, & Villringer, A. \(2026\). Recursion beyond language: Lexical and arithmetic interference) Tj ET
+BT /F1 9 Tf 0.12 0.14 0.14 rg 1 0 0 1 48 194 Tm (in visual hierarchical embedding. Psychological Research, 90, 54. DOI: 10.1007/s00426-026-02252-2) Tj ET
+BT /F1 9 Tf 0.12 0.14 0.14 rg 1 0 0 1 48 179.5 Tm (Cook, D., Martins, M., & Villringer, A. \(2018\). How domain-specific is Merge? DOI: 10.12775/3991-1.016) Tj ET
+BT /F1 9 Tf 0.12 0.14 0.14 rg 1 0 0 1 48 165 Tm (* Equal contribution \(2026 publication\).) Tj ET
+BT /F1 9 Tf 0.4 0.44 0.43 rg 1 0 0 1 550 30 Tm (2) Tj ET
+endstream
+endobj
+xref
+0 9
+0000000000 65535 f 
+0000000009 00000 n 
+0000000058 00000 n 
+0000000121 00000 n 
+0000000191 00000 n 
+0000000266 00000 n 
+0000000402 00000 n 
+0000004603 00000 n 
+0000004739 00000 n 
+trailer
+<< /Size 9 /Root 1 0 R >>
+startxref
+9250
+%%EOF

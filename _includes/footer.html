@@ -1,57 +1,12 @@
 <footer class="site-footer">
-  <div class="wrapper">
-    <div class="footer-container">
-      {%- if site.email -%}
-        <a class="footer-link" href="mailto:{{ site.email }}">...:::emailto:::...</a><br>
-      {%- endif -%}
-      {%- if site.github_username -%}
-        <a href="https://github.com/{{ site.github_username| cgi_escape | escape }}" target="_blank">
-          <svg class="svg-icon">
-            <use xlink:href="{{ '/files/minima-social-icons.svg#github' | relative_url }}">
-            </use>
-          </svg>
-        </a>
-      {%- endif -%}
-      {%- if site.linkedin_username -%}
-        <a href="https://www.linkedin.com/in/{{ site.linkedin_username| cgi_escape | escape }}" target="_blank" >
-          <svg class="svg-icon">
-            <use xlink:href="{{ '/files/minima-social-icons.svg#linkedin' | relative_url }}">
-            </use>
-          </svg>
-        </a>
-      {%- endif -%}
-      {%- if site.so_username -%}
-        <a href="https://stackexchange.com/users/{{ site.so_username| cgi_escape | escape }}" target="_blank" >
-          <svg class="svg-icon">
-            <use xlink:href="{{ '/files/minima-social-icons.svg#stackoverflow' | relative_url }}"></use>
-          </svg>
-        </a>
-      {%- endif -%}
-      {%- if site.twitter_username -%}
-        <a href="https://www.twitter.com/{{ site.twitter_username| cgi_escape | escape }}" target="_blank">
-          <svg class="svg-icon">
-            <use xlink:href="{{ '/files/minima-social-icons.svg#twitter' | relative_url }}">
-            </use>
-          </svg>
-        </a>
-      {%- endif -%}
-      {%- if site.fb_username -%}
-        <a href="https://www.facebook.com/{{ site.fb_username| cgi_escape | escape }}" target="_blank">
-          <svg class="svg-icon">
-            <use xlink:href="{{ '/files/minima-social-icons.svg#facebook' | relative_url }}">
-            </use>
-          </svg>
-        </a>
-      {%- endif -%}
-
-      {%- if site.ig_username -%}
-        <a href="https://www.instagram.com/{{ site.ig_username| cgi_escape | escape }}" target="_blank">
-          <svg class="svg-icon">
-            <use xlink:href="{{ '/files/minima-social-icons.svg#instagram' | relative_url }}">
-            </use>
-          </svg>
-        </a>
-      {%- endif -%}
-    </div>
+  <div class="wrapper footer-inner">
+    <span>{{ site.author | escape }}</span>
+    <nav aria-label="Contact and profiles">
+      <a href="{{ '/projects.html' | relative_url }}">Projects</a>
+      {% if site.github_username %}<a href="https://github.com/{{ site.github_username | escape }}">GitHub</a>{% endif %}
+      {% if site.linkedin_username %}<a href="https://www.linkedin.com/in/{{ site.linkedin_username | escape }}">LinkedIn</a>{% endif %}
+      {% if site.email %}<a href="mailto:{{ site.email }}">Email</a>{% endif %}
+      <a href="{{ '/feed.xml' | relative_url }}">RSS</a>
+    </nav>
   </div>
 </footer>
