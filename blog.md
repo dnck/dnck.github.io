@@ -1,4 +1,4 @@
 ---
 layout: toc
-title: blog
+title: writing
 ---

@@ -1,22 +1,14 @@
 ---
 layout: doctype
 ---
-
-{%- if site.posts.size > 0 -%}
-<div class="paginate">
-{%- for post in site.posts -%}
-{%- assign date_format = site.minima.date_format | default: "%b %-d, %Y" -%}
-<span class="paginate date">{{ post.date | date: date_format }}</span><br>
-<a href="{{ post.url | relative_url }}" class="paginate title">{{ post.title }}</a>
-<br>
-{%- if post.show_excerpt -%}
-<p class="paginate excerpt">
-{{ post.excerpt }}
-</p>
-{%- endif -%}
-{%- endfor -%}
-<p><a href="{{ '/feed.xml' | relative_url }}" class="paginate subscribe">
-Subscribe via RSS
-</a></p>
-</div>
-{%- endif -%}
+<h1>Writing</h1>
+<ul class="writing-list">
+  {% for post in site.posts %}
+  <li>
+    <time datetime="{{ post.date | date_to_xmlschema }}">{{ post.date | date: "%b %-d, %Y" }}</time>
+    <div><a href="{{ post.url | relative_url }}">{{ post.title | escape }}</a>
+    {% if post.show_excerpt %}<div class="writing-excerpt">{{ post.excerpt }}</div>{% endif %}</div>
+  </li>
+  {% endfor %}
+</ul>
+<p><a href="{{ '/feed.xml' | relative_url }}">Subscribe via RSS</a></p>
