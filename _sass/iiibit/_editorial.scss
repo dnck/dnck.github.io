@@ -48,3 +48,49 @@ table { display: block; overflow-x: auto; }
   .writing-list li { grid-template-columns: 1fr; gap: 2px; }
 }
 @media (prefers-reduced-motion: reduce) { .home-fractal { display: none; } }
+
+/* Homepage editorial hierarchy */
+.home-intro { align-items: flex-start; padding-block: 28px 44px; }
+.home-intro > div { min-width: 0; }
+.home-kicker { color: #66706b; font-size: .72rem; font-weight: 650; letter-spacing: .12em; text-transform: uppercase; margin-bottom: 18px; }
+.home-intro h1 { font-size: clamp(2.5rem, 6vw, 3.75rem); margin-bottom: 12px; }
+.home-role { font-size: clamp(1.15rem, 3vw, 1.55rem); font-weight: 500; color: #202523; line-height: 1.4; }
+.home-tagline { max-width: 60ch; font-size: 1.1rem; margin-block: 20px 14px; }
+.home-location { color: #66706b; font-size: .9rem; }
+.home-actions { display: flex; align-items: center; flex-wrap: wrap; gap: 14px 24px; margin-top: 24px; }
+.primary-link, .primary-link:visited { background: #315d4c; color: #fff; padding: 9px 16px; border-radius: 4px; font-weight: 550; }
+.primary-link:hover { color: #fff; background: #25483b; }
+.home-fractal { margin-top: 36px; }
+.home-section { padding-block: 30px; border-bottom: 1px solid #d9ded8; }
+.home-section:last-child { border-bottom: 0; }
+.home-section h2 { margin-top: 0; margin-bottom: 22px; }
+.focus-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 22px 48px; }
+.focus-grid h3 { margin-bottom: 5px; font-size: 1.08rem; }
+.focus-grid p, .research-list p { color: #66706b; margin: 0; }
+.home-section .writing-list { margin-block: 0 18px; }
+.section-link { text-decoration: underline; text-underline-offset: 3px; }
+.research-list { list-style: none; margin: 0; padding: 0; }
+.research-list li { padding: 14px 0; }
+.research-list a { font-weight: 550; }
+.research-list p { font-size: .88rem; margin-top: 4px; }
+/* Code blocks use a consistent light theme with readable unhighlighted text.
+   Applies to both Rouge output and plain fenced code, including legacy posts. */
+.post-content pre, .highlight, .highlighter-rouge .highlight {
+  background: #eceeea;
+  color: #202523;
+  border-radius: 5px;
+}
+.post-content pre { max-width: 100%; overflow-x: auto; white-space: pre; overflow-wrap: normal; font-size: .9rem; line-height: 1.6; }
+.highlight pre { margin: 0; padding: 0; }
+.highlighter-rouge .highlight { padding: 14px 16px; font-size: .9rem; font-weight: 400; }
+.post-content pre code { color: inherit; background: transparent; padding: 0; font-size: inherit; white-space: inherit; }
+.post-content :not(pre) > code { background: #eceeea; color: #24483a; padding: .12em .3em; border-radius: 3px; overflow-wrap: anywhere; }
+.post-content .highlight .c, .post-content .highlight .c1, .post-content .highlight .cm { color: #58645e; }
+.post-content .highlight .k, .post-content .highlight .kd, .post-content .highlight .kn { color: #71328b; }
+.post-content .highlight .s, .post-content .highlight .s1, .post-content .highlight .s2 { color: #315d4c; }
+.post-content .highlight .m, .post-content .highlight .mi { color: #91491a; }
+@media (max-width: 600px) {
+  .home-intro { position: relative; }
+  .home-intro .home-fractal { display: none; }
+  .focus-grid { grid-template-columns: 1fr; gap: 18px; }
+}
