@@ -9,6 +9,7 @@
           <a class="page-link" href="{{ my_page.url | relative_url }}"{% if page.url == my_page.url %} aria-current="page"{% endif %}>{{ my_page.title | capitalize | escape }}</a>
           {% endif %}
         {% endfor %}
+        <a class="page-link" href="{{ '/files/Daniel-Cook-CV.pdf' | relative_url }}" download>CV (PDF)</a>
       </div>
     </nav>
   </div>

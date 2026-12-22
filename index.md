@@ -6,7 +6,7 @@ title: home
   <div>
     <h1>{{ site.author | escape }}</h1>
     <p class="home-role">Site Reliability Engineer</p>
-    <p><a href="{{ '/about.html' | relative_url }}">About</a> · <a href="{{ '/blog.html' | relative_url }}">Writing</a></p>
+    <p><a href="{{ '/about.html' | relative_url }}">About</a> · <a href="{{ '/blog.html' | relative_url }}">Writing</a> · <a href="{{ '/files/Daniel-Cook-CV.pdf' | relative_url }}" download>Download CV (PDF)</a></p>
   </div>
   <img class="home-fractal" src="{{ '/files/fractal.gif' | relative_url }}" alt="" />
 </section>
